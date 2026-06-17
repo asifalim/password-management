@@ -3,3 +3,4 @@ opencode.json
 opencode.jsonc
 .opencode/
 .agents/
+node_modules
